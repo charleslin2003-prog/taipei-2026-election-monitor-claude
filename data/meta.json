@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-04T16:13:15+00:00",
+  "updated_at": "2026-12-04T23:19:53+00:00",
   "mode": "incremental",
-  "total": 54557,
-  "added": 153,
+  "total": 54592,
+  "added": 35,
   "sources": {
     "Google 新聞": {
       "ok": true,
-      "fetched": 365,
+      "fetched": 399,
       "errors": [],
       "calls": 4,
       "failed_calls": 0,
-      "last_attempt_at": "2026-12-04T16:13:15+00:00",
-      "last_success_at": "2026-12-04T16:13:15+00:00",
-      "kept": 271
+      "last_attempt_at": "2026-12-04T23:19:53+00:00",
+      "last_success_at": "2026-12-04T23:19:53+00:00",
+      "kept": 284
     },
     "台灣事實查核中心": {
       "ok": true,
@@ -20,8 +20,8 @@
       "errors": [],
       "calls": 1,
       "failed_calls": 0,
-      "last_attempt_at": "2026-12-04T16:13:15+00:00",
-      "last_success_at": "2026-12-04T16:13:15+00:00",
+      "last_attempt_at": "2026-12-04T23:19:53+00:00",
+      "last_success_at": "2026-12-04T23:19:53+00:00",
       "kept": 1
     },
     "MyGoPen": {
@@ -30,8 +30,8 @@
       "errors": [],
       "calls": 1,
       "failed_calls": 0,
-      "last_attempt_at": "2026-12-04T16:13:15+00:00",
-      "last_success_at": "2026-12-04T16:13:15+00:00",
+      "last_attempt_at": "2026-12-04T23:19:53+00:00",
+      "last_success_at": "2026-12-04T23:19:53+00:00",
       "kept": 2
     },
     "PTT 八卦板": {
@@ -40,9 +40,9 @@
       "errors": [],
       "calls": 1,
       "failed_calls": 0,
-      "last_attempt_at": "2026-12-04T16:13:15+00:00",
-      "last_success_at": "2026-12-04T16:13:15+00:00",
-      "kept": 1
+      "last_attempt_at": "2026-12-04T23:19:53+00:00",
+      "last_success_at": "2026-12-04T23:19:53+00:00",
+      "kept": 0
     },
     "PTT 政黑板": {
       "ok": true,
@@ -50,9 +50,9 @@
       "errors": [],
       "calls": 1,
       "failed_calls": 0,
-      "last_attempt_at": "2026-12-04T16:13:15+00:00",
-      "last_success_at": "2026-12-04T16:13:15+00:00",
-      "kept": 2
+      "last_attempt_at": "2026-12-04T23:19:53+00:00",
+      "last_success_at": "2026-12-04T23:19:53+00:00",
+      "kept": 4
     },
     "Cofacts": {
       "ok": true,
@@ -60,9 +60,9 @@
       "errors": [],
       "calls": 2,
       "failed_calls": 0,
-      "last_attempt_at": "2026-12-04T16:13:15+00:00",
-      "last_success_at": "2026-12-04T16:13:15+00:00",
-      "kept": 40
+      "last_attempt_at": "2026-12-04T23:19:53+00:00",
+      "last_success_at": "2026-12-04T23:19:53+00:00",
+      "kept": 41
     }
   },
   "llm": {
